@@ -1,6 +1,6 @@
 Hello everyone and welcomed!
 
-It all started when I was the fortunate winner of bitcoin rock #6 in an airdrop competition by the young and talented artist @BennyCage2 on twitter. From the get-go, I thought the concept of bitcoin rocks was genius because it was thumbing our noses to the Ethereum community and their Ether rocks. For those of you who don't know what I'm talking about, ether rocks, currently valued multi million dollars each (etherrocks.com / https://twitter.com/etherrockprice/status/1433494197995069446 ), was an early 2017 NFT project sending the message that Bitcoin is a f*cking rock compared to ETH.
+It all started when I was the fortunate winner of bitcoin rock #6 in an airdrop competition by the young and talented artist @BennyCage2 on twitter. From the get-go, I thought Benny's concept was genius because it was thumbing our noses to the Ethereum community and their Ether rocks. For those of you who don't remember, ether rocks was an early 2017 NFT project sending the message that Bitcoin is a f*cking rock compared to ETH. That project, which had litterally zero artistic value IMHO, managed to capture so much value behind its message that an ether rock is currently valued millions of dollars (project: etherrocks.com / latest price: https://twitter.com/etherrockprice/status/1433494197995069446 ).
 
 Benny's bitcon rock #5 was my fist contact with NFT and so I started investigating about their value, and I obviously stumbled on Tasha's diamond-destroyed NFT experiment. 
 @RealNatashaChe's 3 conditions for NFTs to 
